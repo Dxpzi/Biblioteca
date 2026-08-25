@@ -10,7 +10,7 @@ namespace Biblioteca
         public DateTime Fecha;
         public bool Prestado;
 
-
+        
         public Libro()
         {
 

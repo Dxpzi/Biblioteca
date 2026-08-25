@@ -7,7 +7,7 @@
             Libro[] libros = new Libro[100];
 
             int cantidadLibros = 0;
-
+            
             int opcion = 0;
 
             while (opcion != 6)
